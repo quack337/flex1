@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Serif+KR:wght@200..900&display=swap');
+
+@mixin ff-noto-sans {
+  font-family:  "Noto Sans KR", system-ui, sans-serif;
+  font-optical-sizing: auto;
+}
+
+@mixin ff-noto-serif {
+  font-family:  "Noto Serif KR", system-ui, serif;
+  font-optical-sizing: auto;
+}

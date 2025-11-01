@@ -1,0 +1,31 @@
+:root {
+  --btn-gray: #eee;
+  --btn-blue: #06f;
+  --btn-green: #0a0;
+  --btn-red: #c00;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --btn-gray: #999;
+    --btn-blue: #02c;
+    --btn-green: #070;
+    --btn-red: #700;
+  }
+}
+.btn {
+  display: inline-block; padding: 0.25em 1.2em; margin-right: 0.3em;
+  font-size: var(--font-size); text-decoration: none; border: none;
+  color: black; background-color: var(--btn-gray);
+  border: 1px solid #aaa;
+  cursor: pointer; border-radius: .3em;
+  &:active { transform: translateY(0.1em); }
+  &:hover { filter: brightness(120%); }
+}
+.btn.blue, .btn.green, .btn.red { color: white; }
+.btn.blue { background-color: var(--btn-blue); border: 1px solid var(--btn-blue); }
+.btn.green { background-color: var(--btn-green); border: 1px solid var(--btn-green); }
+.btn.red { background-color: var(--btn-red); border: 1px solid var(--btn-red); }
+.btn.lg { font-size: 1.1em; }
+.btn.sm { font-size: 0.9em; padding: .2em 1em; }
+.btn.xs { font-size: 0.9em; padding: .2em .7em; }

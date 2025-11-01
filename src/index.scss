@@ -1,0 +1,52 @@
+@import './scss/button.scss';
+@import './scss/font.scss';
+
+:root {
+  --font-size: 12pt;
+  --content-width: 60rem;
+
+  --bg-body: #f4f4f4;
+  --bg-header: #222;
+  --bg-content: #fff;
+
+  --fg-primary: #000;
+  --fg-secondary: #666;
+  --fg-header: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    --bg-body: #080808;
+    --bg-header: #333;
+    --bg-content: #000;
+
+    --fg-primary: #f6f6f6;
+    --fg-secondary: #e6e6e6;
+    --fg-header: #f6f6f6;
+  }
+}
+
+:root {
+  height: 100%;
+  background-color: var(--bg-body); color: var(--fg-primary);
+  font-size: var(--font-size);
+  @include ff_noto-sans;
+}
+
+body {
+  margin: 0; height: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+div#root { height: 100%; }
+
+* { box-sizing: border-box; padding: 0; margin: 0; }
+h1 { font-size: 1.6rem; margin-bottom: .5em; }
+h2 { font-size: 1.4rem; margin-bottom: .5em; }
+h3 { font-size: 1.2rem; margin-bottom: .5em; }
+h4,h5,h6,h7 { font-size: 1.1rem; margin-bottom: .5em; }
+p { margin-bottom: 1em; }
+a { color: inherit; text-decoration: none; }
